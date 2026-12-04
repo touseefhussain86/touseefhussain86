@@ -26,8 +26,8 @@ Convert PDFs and scanned images to Excel, Word, CSV and TXT with OpenCV cleanup 
 
 `Python` · `OpenCV` · `Tesseract OCR` · `Streamlit` · `openpyxl` · `python-docx`
 
-### 🎓 Academy Manager
-School + academy management system in one app: students, attendance, fees, tests/results and backups. Supports Playgroup → Class 12, Punjab & Federal boards, fee receipts, report cards, timetable and WhatsApp fee reminders.
+### 🎓 Campus Manager Pro
+School & Academy Management System in one app: students, attendance, fees, tests/results and backups. Supports Playgroup → Class 12, Punjab & Federal boards, fee receipts, report cards, timetable and WhatsApp fee reminders.
 
 [![Live Demo](https://img.shields.io/badge/▶️_Live_Demo-Streamlit-FF4B4B?style=flat)](https://academy-manager.streamlit.app/)
 [![Code](https://img.shields.io/badge/💻_Code-GitHub-181717?style=flat&logo=github)](https://github.com/touseefhussain86/Academy-manager)

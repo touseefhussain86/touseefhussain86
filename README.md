@@ -7,10 +7,10 @@ I build practical tools with Python, OpenCV and Streamlit — and sell document-
 
 - **CertiGuard AI** — Restoration + forgery detection for academic certificates (ELA, copy-move SIFT, noise/edge analysis, AI-generation likelihood). 100% accuracy on a 40-image synthetic test set.
   - ▶️ Live demo: https://certiguard-ai-app.streamlit.app/
-  - 💻 Code: https://github.com/Student143811/CertiGuard-AI
+  - 💻 Code: https://github.com/touseefhussain86/CertiGuard-AI
 - **DocuExtract Pro** — Convert PDFs and scanned images to Excel, Word, CSV and TXT with OpenCV cleanup + OCR and automatic table splitting.
   - ▶️ Live demo: https://docuextractpro.streamlit.app/
-  - 💻 Code: https://github.com/Student143811/Docu-extractPro
+  - 💻 Code: https://github.com/touseefhussain86/Docu-extractPro
 
 ## 🛠️ Skills
 
